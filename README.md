@@ -29,11 +29,11 @@
 
 - 📝 I regularly share content on [Linkedin](https://www.linkedin.com/in/nahuel-guillermo-viera-a104a52a5/)
 
-- 💬 Ask me about **'Clean code', 'Code architecture', Java, JDK, Spring, SQL, AWS**
+- 💬 Ask me about **Java, JDK, Spring, SQL, AWS, Angular, Docker**
 
 - 📫 Feel free to reach me out **nahuelguillermoviera@gmail.com**
 
-- 🏠 Also i've a phone number **+598 96 292 464**
+- 🏠 Also i've a phone number **+598 99 319 553**
 <!--Intro end-->
 
 
